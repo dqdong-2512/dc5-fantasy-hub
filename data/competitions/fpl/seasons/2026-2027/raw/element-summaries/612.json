@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 120,
-      "code": 2645314,
-      "team_h": 20,
-      "team_h_score": null,
-      "team_a": 19,
-      "team_a_score": null,
-      "event": 12,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-11-29T14:05:00Z",
-      "event_name": "Gameweek 12",
-      "is_home": true,
-      "difficulty": 3
-    },
-    {
       "id": 127,
       "code": 2645321,
       "team_h": 14,
@@ -871,8 +855,8 @@
       "total_points": 0,
       "was_home": true,
       "kickoff_time": "2026-11-29T14:05:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 0,
+      "team_a_score": 2,
       "round": 12,
       "modified": false,
       "minutes": 0,
