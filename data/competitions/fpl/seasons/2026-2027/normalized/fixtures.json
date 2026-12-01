@@ -1437,7 +1437,7 @@
     "homeTeamScore": 3,
     "awayTeamScore": 2,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-27T20:00:00Z",
     "homeDifficulty": 4,
     "awayDifficulty": 2
@@ -1450,7 +1450,7 @@
     "homeTeamScore": 3,
     "awayTeamScore": 0,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-28T15:00:00Z",
     "homeDifficulty": 2,
     "awayDifficulty": 3
@@ -1463,7 +1463,7 @@
     "homeTeamScore": 0,
     "awayTeamScore": 4,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-28T15:00:00Z",
     "homeDifficulty": 3,
     "awayDifficulty": 3
@@ -1476,7 +1476,7 @@
     "homeTeamScore": 2,
     "awayTeamScore": 2,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-28T17:30:00Z",
     "homeDifficulty": 3,
     "awayDifficulty": 2
@@ -1489,7 +1489,7 @@
     "homeTeamScore": 1,
     "awayTeamScore": 1,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-29T12:00:00Z",
     "homeDifficulty": 4,
     "awayDifficulty": 3
@@ -1502,7 +1502,7 @@
     "homeTeamScore": 0,
     "awayTeamScore": 1,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-29T14:05:00Z",
     "homeDifficulty": 3,
     "awayDifficulty": 4
@@ -1515,7 +1515,7 @@
     "homeTeamScore": 2,
     "awayTeamScore": 3,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-29T14:05:00Z",
     "homeDifficulty": 2,
     "awayDifficulty": 2
@@ -1528,7 +1528,7 @@
     "homeTeamScore": 1,
     "awayTeamScore": 2,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-29T14:05:00Z",
     "homeDifficulty": 3,
     "awayDifficulty": 3
@@ -1541,7 +1541,7 @@
     "homeTeamScore": 0,
     "awayTeamScore": 2,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-29T14:05:00Z",
     "homeDifficulty": 3,
     "awayDifficulty": 3
@@ -1554,7 +1554,7 @@
     "homeTeamScore": 2,
     "awayTeamScore": 2,
     "started": true,
-    "finished": false,
+    "finished": true,
     "kickoffTime": "2026-11-29T16:30:00Z",
     "homeDifficulty": 4,
     "awayDifficulty": 5
