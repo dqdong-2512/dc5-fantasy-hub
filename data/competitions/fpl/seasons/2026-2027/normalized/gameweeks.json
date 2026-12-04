@@ -87,8 +87,8 @@
     "id": 13,
     "name": "Gameweek 13",
     "deadlineTime": "2026-12-01T18:30:00Z",
-    "finished": false,
-    "averageEntryScore": 39
+    "finished": true,
+    "averageEntryScore": 43
   },
   {
     "id": 14,
