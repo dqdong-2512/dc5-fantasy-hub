@@ -94,8 +94,8 @@
     "id": 14,
     "name": "Gameweek 14",
     "deadlineTime": "2026-12-05T11:00:00Z",
-    "finished": false,
-    "averageEntryScore": 45
+    "finished": true,
+    "averageEntryScore": 48
   },
   {
     "id": 15,
