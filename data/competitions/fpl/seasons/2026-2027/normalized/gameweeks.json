@@ -101,8 +101,8 @@
     "id": 15,
     "name": "Gameweek 15",
     "deadlineTime": "2026-12-12T13:30:00Z",
-    "finished": false,
-    "averageEntryScore": 50
+    "finished": true,
+    "averageEntryScore": 55
   },
   {
     "id": 16,

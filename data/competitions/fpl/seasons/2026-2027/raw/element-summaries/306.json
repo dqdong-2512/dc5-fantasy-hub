@@ -46,7 +46,7 @@
       "kickoff_time": "2026-12-30T20:15:00Z",
       "event_name": "Gameweek 18",
       "is_home": true,
-      "difficulty": 4
+      "difficulty": 3
     },
     {
       "id": 181,
@@ -94,7 +94,7 @@
       "kickoff_time": "2027-01-17T14:00:00Z",
       "event_name": "Gameweek 21",
       "is_home": false,
-      "difficulty": 4
+      "difficulty": 3
     },
     {
       "id": 216,
@@ -110,7 +110,7 @@
       "kickoff_time": "2027-01-23T15:00:00Z",
       "event_name": "Gameweek 22",
       "is_home": true,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 221,
@@ -270,7 +270,7 @@
       "kickoff_time": "2027-04-17T14:00:00Z",
       "event_name": "Gameweek 32",
       "is_home": true,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 328,
@@ -318,7 +318,7 @@
       "kickoff_time": "2027-05-08T14:00:00Z",
       "event_name": "Gameweek 35",
       "is_home": false,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 357,
@@ -350,7 +350,7 @@
       "kickoff_time": "2027-05-23T14:00:00Z",
       "event_name": "Gameweek 37",
       "is_home": false,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 377,
@@ -996,10 +996,10 @@
       "saves": 0,
       "bonus": 0,
       "bps": 4,
-      "influence": "0.0",
-      "creativity": "0.0",
-      "threat": "0.0",
-      "ict_index": "0.0",
+      "influence": "18.4",
+      "creativity": "1.7",
+      "threat": "7.0",
+      "ict_index": "2.7",
       "clearances_blocks_interceptions": 6,
       "recoveries": 7,
       "tackles": 2,

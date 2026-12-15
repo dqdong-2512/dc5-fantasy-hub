@@ -126,7 +126,7 @@
       "kickoff_time": "2027-02-01T20:00:00Z",
       "event_name": "Gameweek 23",
       "is_home": true,
-      "difficulty": 3
+      "difficulty": 2
     },
     {
       "id": 239,
@@ -142,7 +142,7 @@
       "kickoff_time": "2027-02-06T15:00:00Z",
       "event_name": "Gameweek 24",
       "is_home": false,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 243,
@@ -350,7 +350,7 @@
       "kickoff_time": "2027-05-23T14:00:00Z",
       "event_name": "Gameweek 37",
       "is_home": true,
-      "difficulty": 2
+      "difficulty": 3
     },
     {
       "id": 373,
@@ -998,7 +998,7 @@
       "bps": -4,
       "influence": "0.0",
       "creativity": "0.0",
-      "threat": "0.0",
+      "threat": "4.0",
       "ict_index": "0.0",
       "clearances_blocks_interceptions": 1,
       "recoveries": 1,
