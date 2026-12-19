@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 158,
-      "code": 2645352,
-      "team_h": 15,
-      "team_h_score": null,
-      "team_a": 11,
-      "team_a_score": null,
-      "event": 16,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-19T15:00:00Z",
-      "event_name": "Gameweek 16",
-      "is_home": false,
-      "difficulty": 5
-    },
-    {
       "id": 166,
       "code": 2645360,
       "team_h": 11,
@@ -936,8 +920,8 @@
       "total_points": 0,
       "was_home": false,
       "kickoff_time": "2026-12-19T15:00:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 2,
+      "team_a_score": 1,
       "round": 16,
       "modified": false,
       "minutes": 0,
