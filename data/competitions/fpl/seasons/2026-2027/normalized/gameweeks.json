@@ -108,8 +108,8 @@
     "id": 16,
     "name": "Gameweek 16",
     "deadlineTime": "2026-12-19T11:00:00Z",
-    "finished": false,
-    "averageEntryScore": 65
+    "finished": true,
+    "averageEntryScore": 68
   },
   {
     "id": 17,
