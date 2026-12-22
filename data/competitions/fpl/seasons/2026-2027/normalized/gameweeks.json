@@ -163,28 +163,28 @@
   {
     "id": 24,
     "name": "Gameweek 24",
-    "deadlineTime": "2027-02-06T13:30:00Z",
+    "deadlineTime": "2027-02-05T18:30:00Z",
     "finished": false,
     "averageEntryScore": 0
   },
   {
     "id": 25,
     "name": "Gameweek 25",
-    "deadlineTime": "2027-02-10T18:30:00Z",
+    "deadlineTime": "2027-02-09T18:00:00Z",
     "finished": false,
     "averageEntryScore": 0
   },
   {
     "id": 26,
     "name": "Gameweek 26",
-    "deadlineTime": "2027-02-20T13:30:00Z",
+    "deadlineTime": "2027-02-20T11:00:00Z",
     "finished": false,
     "averageEntryScore": 0
   },
   {
     "id": 27,
     "name": "Gameweek 27",
-    "deadlineTime": "2027-02-27T13:30:00Z",
+    "deadlineTime": "2027-02-26T18:30:00Z",
     "finished": false,
     "averageEntryScore": 0
   },
