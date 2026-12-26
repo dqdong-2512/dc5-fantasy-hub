@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 166,
-      "code": 2645360,
-      "team_h": 11,
-      "team_h_score": null,
-      "team_a": 14,
-      "team_a_score": null,
-      "event": 17,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2026-12-26T17:30:00Z",
-      "event_name": "Gameweek 17",
-      "is_home": false,
-      "difficulty": 3
-    },
-    {
       "id": 171,
       "code": 2645365,
       "team_h": 2,
@@ -1049,8 +1033,8 @@
       "total_points": 0,
       "was_home": false,
       "kickoff_time": "2026-12-26T17:30:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 1,
+      "team_a_score": 1,
       "round": 17,
       "modified": false,
       "minutes": 0,
