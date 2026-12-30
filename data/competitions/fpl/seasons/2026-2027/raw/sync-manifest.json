@@ -1,24 +1,24 @@
 {
   "competition": "fpl",
   "season": "2026-2027",
-  "syncedAt": "2026-12-30T06:34:51.267Z",
+  "syncedAt": "2026-12-30T23:44:21.140Z",
   "trigger": "automatic",
   "mode": "full-refresh",
   "complete": true,
   "source": "https://fantasy.premierleague.com/api",
   "counts": {
-    "players": 692,
+    "players": 695,
     "teams": 20,
     "gameweeks": 38,
     "fixtures": 380,
     "elementTypes": 4,
-    "playerDetails": 692,
+    "playerDetails": 695,
     "eventLiveSnapshots": 38
   },
   "coverage": {
     "playerDetails": {
-      "expected": 692,
-      "actual": 692
+      "expected": 695,
+      "actual": 695
     },
     "eventLive": {
       "expected": 38,
