@@ -122,8 +122,8 @@
     "id": 18,
     "name": "Gameweek 18",
     "deadlineTime": "2026-12-29T18:00:00Z",
-    "finished": false,
-    "averageEntryScore": 54
+    "finished": true,
+    "averageEntryScore": 56
   },
   {
     "id": 19,
