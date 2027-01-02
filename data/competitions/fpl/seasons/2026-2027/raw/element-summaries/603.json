@@ -1,22 +1,6 @@
 {
   "fixtures": [
     {
-      "id": 186,
-      "code": 2645380,
-      "team_h": 13,
-      "team_h_score": null,
-      "team_a": 9,
-      "team_a_score": null,
-      "event": 19,
-      "finished": false,
-      "minutes": 0,
-      "provisional_start_time": false,
-      "kickoff_time": "2027-01-01T20:00:00Z",
-      "event_name": "Gameweek 19",
-      "is_home": true,
-      "difficulty": 3
-    },
-    {
       "id": 197,
       "code": 2645391,
       "team_h": 13,
@@ -1103,8 +1087,8 @@
       "total_points": 0,
       "was_home": true,
       "kickoff_time": "2027-01-01T20:00:00Z",
-      "team_h_score": null,
-      "team_a_score": null,
+      "team_h_score": 3,
+      "team_a_score": 1,
       "round": 19,
       "modified": false,
       "minutes": 0,
